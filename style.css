@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  font-family: "Font Awesome 5 Free";
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+main h1 {
+  font-size: 64px;
+  color: #212529;
+  font-weight: 500;
+}
+main span {
+  font-size: 96px;
+  color: black;
+  font-weight: 400;
+}
+.btns-div {
+  display: flex;
+  gap: 10px;
+}
+.btn1 {
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: #dc3545;
+  border-color: #dc3545;
+  color: white;
+ width: 50px; 
+  font-size: 40px;
+}
+.btn2{
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: #6c757d;
+  border-color: #6c757d;
+  color: white;
+ width: 70px; 
+  font-size: 20px;   
+}
+.btn3{
+border: 1px solid transparent;
+  border-radius: 4px;
+  background-color: #198754;
+  border-color: #198754;
+  color: white;
+ width: 50px; 
+  font-size: 40px;
+}
