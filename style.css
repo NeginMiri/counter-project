@@ -53,3 +53,21 @@ border: 1px solid transparent;
  width: 50px; 
   font-size: 40px;
 }
+.btn1:hover{
+  background-color: #d13444e8;
+}
+.btn1:active{
+border: 5px #d13444e8 solid;
+}
+.btn2:hover{
+  background-color: #6c757dde;
+}
+.btn2:active{
+border: 5px #6c757dde solid;
+}
+.btn3:hover{
+  background-color: #198754d3;
+}
+.btn3:active{
+border: 5px #198754d3 solid;
+}
